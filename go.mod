@@ -1,9 +1,10 @@
-module github.com/immannino/md
+module github.com/immannino/mdpp
 
 go 1.26.0
 
 require (
 	github.com/MichaelMure/go-term-markdown v0.1.4
+	github.com/fatih/color v1.9.0
 	github.com/urfave/cli/v3 v3.14.0
 	golang.org/x/term v0.48.0
 )
@@ -15,7 +16,6 @@ require (
 	github.com/disintegration/imaging v1.6.2 // indirect
 	github.com/dlclark/regexp2 v1.1.6 // indirect
 	github.com/eliukblau/pixterm/pkg/ansimage v0.0.0-20191210081756-9fb6cf8c2f75 // indirect
-	github.com/fatih/color v1.9.0 // indirect
 	github.com/gomarkdown/markdown v0.0.0-20191123064959-2c17d62f5098 // indirect
 	github.com/kyokomi/emoji/v2 v2.2.8 // indirect
 	github.com/lucasb-eyer/go-colorful v1.0.3 // indirect
